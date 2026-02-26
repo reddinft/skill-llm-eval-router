@@ -1,7 +1,7 @@
 ---
 name: llm-eval-router
 description: Shadow-test local Ollama models against a cloud baseline with a multi-judge ensemble. Automatically promotes models when statistically proven equivalent — reducing API costs with evidence, not hope.
-homepage: https://github.com/reddinft/hybrid-control-plane
+homepage: https://github.com/reddinft/skill-llm-eval-router
 metadata:
   {
     "openclaw": { "emoji": "🧪", "requires": { "env": ["ANTHROPIC_API_KEY", "OPENAI_API_KEY"], "tools": ["ollama"] } }
